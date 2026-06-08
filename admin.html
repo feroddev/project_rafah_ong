@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Dashboard | Projeto Rafah</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="admin-body">
+    <a class="skip-link" href="#conteudo-admin">Ir para o conteúdo</a>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="header-shell">
+          <div class="header-row">
+            <a class="brand" href="index.html">
+              <img
+                class="brand-img"
+                src="assets/logo_projeto.png"
+                width="220"
+                height="70"
+                decoding="async"
+                alt="Projeto Rafah"
+              />
+            </a>
+            <span class="visually-hidden">Área administrativa</span>
+            <a
+              class="nav-pill__cta nav-cta"
+              href="index.html"
+              style="margin-left: auto"
+              >Voltar ao site</a
+            >
+          </div>
+        </div>
+      </header>
+
+      <main id="conteudo-admin" class="site-main admin-main">
+        <div class="admin-header-bar">
+          <h1>Painel do grupo</h1>
+          <a class="btn btn-ghost" href="index.html" style="border-color: rgba(255,255,255,0.5)">Voltar ao site</a>
+        </div>
+
+        <section aria-labelledby="titulo-voluntarios">
+          <h2 class="section-title" id="titulo-voluntarios">Voluntários</h2>
+          <p class="section-intro">
+            Lista para gestão de cadastros. Em produção, esta tabela será
+            alimentada pelo back-end. Cadastros enviados pelo formulário de
+            demonstração aparecem após envio (armazenamento local do navegador).
+          </p>
+          <div class="table-wrap">
+            <table class="data-table" id="tabela-voluntarios">
+              <thead>
+                <tr>
+                  <th scope="col">Nome</th>
+                  <th scope="col">E-mail</th>
+                  <th scope="col">WhatsApp</th>
+                  <th scope="col">Origem</th>
+                  <th scope="col">Ações</th>
+                </tr>
+              </thead>
+              <tbody id="volunteers-tbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="admin-section" aria-labelledby="titulo-conteudo">
+          <h2 class="section-title" id="titulo-conteudo">Textos do site</h2>
+          <p class="section-intro">
+            Estrutura reservada para que gestores editem blocos de conteúdo no
+            futuro (CMS ou painel integrado).
+          </p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Página / bloco</th>
+                  <th scope="col">Descrição</th>
+                  <th scope="col">Ações</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Home — lema</td>
+                  <td>Frase principal do herói</td>
+                  <td>
+                    <button type="button" class="btn-sm" data-edit-block="home-hero">
+                      Editar
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Quem Somos — missão</td>
+                  <td>Texto sobre Rafah e objetivos</td>
+                  <td>
+                    <button type="button" class="btn-sm" data-edit-block="about-mission">
+                      Editar
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Ações — hospitais</td>
+                  <td>Parágrafos dos hospitais parceiros</td>
+                  <td>
+                    <button type="button" class="btn-sm" data-edit-block="actions-hospitals">
+                      Editar
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Doar — PIX e itens</td>
+                  <td>Instruções de doação</td>
+                  <td>
+                    <button type="button" class="btn-sm" data-edit-block="donate-copy">
+                      Editar
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <p
+          class="hint"
+          id="admin-toast"
+          role="status"
+          aria-live="polite"
+          style="margin-top: 1rem"
+        ></p>
+      </main>
+
+      <footer class="site-footer">
+        <p class="footer-bottom" style="border: none; margin: 0">
+          Uso interno — Projeto Rafah
+        </p>
+      </footer>
+    </div>
+    <script>
+      (function () {
+        var tbody = document.getElementById("volunteers-tbody");
+        var toast = document.getElementById("admin-toast");
+        function labelOrigem(v) {
+          var map = {
+            amigos: "Amigos",
+            redes_sociais: "Redes Sociais",
+            trabalho_voluntario: "Durante Trabalho Voluntário",
+            outro: "Outro",
+          };
+          return map[v] || v || "—";
+        }
+        function render() {
+          tbody.innerHTML = "";
+          var rows = [];
+          try {
+            var raw = localStorage.getItem("rafah_volunteers");
+            rows = raw ? JSON.parse(raw) : [];
+            if (!Array.isArray(rows)) rows = [];
+          } catch (e) {
+            rows = [];
+          }
+          if (rows.length === 0) {
+            var tr = document.createElement("tr");
+            tr.innerHTML =
+              '<td colspan="5">Nenhum cadastro local. Envie um teste em voluntario.html.</td>';
+            tbody.appendChild(tr);
+            return;
+          }
+          rows.forEach(function (r, index) {
+            var tr = document.createElement("tr");
+            tr.innerHTML =
+              "<td>" +
+              escapeHtml(r.nome_completo) +
+              "</td><td>" +
+              escapeHtml(r.email) +
+              "</td><td>" +
+              escapeHtml(r.whatsapp) +
+              "</td><td>" +
+              escapeHtml(labelOrigem(r.origem)) +
+              '</td><td><button type="button" class="btn-sm btn-sm-secondary" data-edit-volunteer="' +
+              index +
+              '">Editar</button></td>';
+            tbody.appendChild(tr);
+          });
+        }
+        function escapeHtml(s) {
+          if (s == null) return "";
+          return String(s)
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;");
+        }
+        document.addEventListener("click", function (e) {
+          var t = e.target;
+          if (t.getAttribute && t.getAttribute("data-edit-volunteer") !== null) {
+            toast.textContent =
+              "Ação «Editar» reservada para integração com API (volunteer id: " +
+              t.getAttribute("data-edit-volunteer") +
+              ").";
+          }
+          if (t.getAttribute && t.getAttribute("data-edit-block")) {
+            toast.textContent =
+              "Edição de conteúdo («" +
+              t.getAttribute("data-edit-block") +
+              "») será habilitada quando o CMS/back-end estiver disponível.";
+          }
+        });
+        render();
+      })();
+    </script>
+  </body>
+</html>

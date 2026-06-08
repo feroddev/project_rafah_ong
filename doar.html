@@ -1,0 +1,244 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Doações PIX e contato para doação de itens — Projeto Rafah."
+    />
+    <title>Doar | Projeto Rafah</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo</a>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="header-shell">
+          <div class="header-row">
+            <a class="brand" href="index.html">
+              <img
+                class="brand-img"
+                src="assets/logo_projeto.png"
+                width="220"
+                height="70"
+                decoding="async"
+                alt="Projeto Rafah"
+              />
+            </a>
+            <button
+              type="button"
+              class="nav-toggle"
+              aria-expanded="false"
+              aria-controls="header-nav-slot"
+              id="btn-menu"
+            >
+              <span class="visually-hidden">Abrir menu</span>
+              <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+            <div class="header-nav-slot" id="header-nav-slot">
+              <nav
+                class="nav-pill site-nav"
+                id="menu-principal"
+                aria-label="Principal"
+              >
+                <ul class="nav-pill__links">
+                  <li><a href="index.html">Início</a></li>
+                  <li><a href="quem-somos.html">Quem somos</a></li>
+                  <li><a href="acoes.html">Ações</a></li>
+                  <li><a href="depoimentos.html">Depoimentos</a></li>
+                  <li><a href="voluntario.html">Seja voluntário</a></li>
+                </ul>
+                <a
+                  class="nav-pill__cta nav-cta"
+                  href="doar.html"
+                  aria-current="page"
+                  >Doar</a
+                >
+              </nav>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="conteudo-principal" class="site-main site-main--inner">
+        <header class="page-head">
+          <h1 class="section-title">Doações</h1>
+          <p class="section-intro">
+            Sua contribuição financia visitas, apoio a famílias e custeio do bazar
+            solidário. Toda doação faz diferença. Saiba como usamos recursos na
+            página <a href="acoes.html">Ações</a>.
+          </p>
+        </header>
+
+        <section class="content-block" aria-labelledby="titulo-pix">
+          <h2 id="titulo-pix">Chave PIX (CNPJ)</h2>
+          <p>
+            Doe via PIX usando a chave abaixo. O titular da conta é o Projeto
+            Rafah (CNPJ <strong>58693669000196</strong>).
+          </p>
+          <div class="pix-box">
+            <p style="margin: 0; font-size: 0.95rem; opacity: 0.9">
+              Chave PIX — CNPJ
+            </p>
+            <p class="pix-key">58693669000196</p>
+            <button type="button" class="btn btn-primary" id="btn-copiar-pix">
+              Copiar chave
+            </button>
+            <p
+              class="hint"
+              id="pix-copy-status"
+              role="status"
+              aria-live="polite"
+              style="color: var(--color-yellow-400); margin-top: 0.75rem"
+            ></p>
+          </div>
+        </section>
+
+        <section class="content-block" aria-labelledby="titulo-itens">
+          <h2 id="titulo-itens">Doação de itens</h2>
+          <p>
+            Para doações em espécie (roupas, itens para o bazar, materiais
+            solicitados em campanhas), entre em contato pelo WhatsApp:
+          </p>
+          <p style="font-size: 1.25rem; font-weight: 700">
+            <a href="https://wa.me/5531997510829">31 99751-0829</a>
+          </p>
+          <p class="hint">
+            Nossa equipe orienta sobre horários de entrega e lista de
+            prioridades conforme a necessidade das famílias atendidas.
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner footer-grid">
+          <div class="footer-col footer-col--brand">
+            <img
+              class="footer-logo"
+              src="public/logoFooter.png"
+              width="240"
+              height="120"
+              decoding="async"
+              alt="Projeto Rafah"
+            />
+            <div class="footer-social" aria-label="Redes sociais">
+              <a
+                class="footer-social__link"
+                href="https://www.instagram.com/projetorafah/"
+                rel="noopener noreferrer"
+                target="_blank"
+                aria-label="Instagram do Projeto Rafah"
+              >
+                <img
+                  class="footer-social__icon"
+                  src="public/instagram.png"
+                  width="22"
+                  height="22"
+                  alt=""
+                  decoding="async"
+                />
+              </a>
+              <a
+                class="footer-social__link"
+                href="https://www.facebook.com/projetorafah/"
+                rel="noopener noreferrer"
+                target="_blank"
+                aria-label="Facebook do Projeto Rafah"
+              >
+                <img
+                  class="footer-social__icon"
+                  src="public/facebook.png"
+                  width="22"
+                  height="22"
+                  alt=""
+                  decoding="async"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Navegação</h2>
+            <ul class="footer-links">
+              <li><a href="index.html">Início</a></li>
+              <li><a href="quem-somos.html">Quem somos</a></li>
+              <li><a href="acoes.html">Ações</a></li>
+              <li><a href="depoimentos.html">Depoimentos</a></li>
+              <li><a href="voluntario.html">Seja voluntário</a></li>
+              <li><a href="doar.html">Doar</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Contato</h2>
+            <ul class="footer-contact">
+              <li>
+                <span class="footer-icon" aria-hidden="true">📍</span>
+                Bazar solidário: Rua Piauí, 164
+              </li>
+              <li class="footer-contact__item footer-contact__item--whatsapp">
+                <img
+                  class="footer-contact__whatsapp-icon"
+                  src="public/whatsapp.png"
+                  width="20"
+                  height="20"
+                  alt=""
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <span class="footer-contact__whatsapp-text">
+                  <a href="https://wa.me/5531997510829">31 99751-0829</a>
+                  (WhatsApp)
+                </span>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col footer-col--donate">
+            <p class="footer-pix-label">Apoie — chave PIX (CNPJ)</p>
+            <p class="footer-pix-key">58693669000196</p>
+            <a class="btn-footer-donate" href="doar.html">Doar</a>
+          </div>
+        </div>
+        <p class="footer-bottom">
+          © <span id="ano-atual"></span> Projeto Rafah.
+        </p>
+      </footer>
+    </div>
+    <script>
+      document.getElementById("ano-atual").textContent =
+        new Date().getFullYear();
+      (function () {
+        var btn = document.getElementById("btn-menu");
+        var slot = document.getElementById("header-nav-slot");
+        var nav = document.getElementById("menu-principal");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          var open;
+          if (slot) {
+            open = slot.classList.toggle("is-open");
+          } else if (nav) {
+            open = nav.classList.toggle("is-open");
+          } else {
+            return;
+          }
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+      })();
+      (function () {
+        var key = "58693669000196";
+        var btn = document.getElementById("btn-copiar-pix");
+        var st = document.getElementById("pix-copy-status");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(key).then(function () {
+              st.textContent = "Chave copiada para a área de transferência.";
+            });
+          } else {
+            st.textContent =
+              "Copie manualmente: " + key;
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
