@@ -67,9 +67,11 @@ O deploy é automático via GitHub Actions ao fazer push na branch `main`.
 ### Primeira configuração (uma vez)
 
 1. Acesse o repositório no GitHub: [feroddev/project_rafah_ong](https://github.com/feroddev/project_rafah_ong)
-2. Vá em **Settings → Pages**
-3. Em **Build and deployment**, selecione **Source: GitHub Actions**
-4. Faça push na branch `main` — o workflow publica o site
+2. Aguarde o workflow **Deploy GitHub Pages** concluir em **Actions** (ele cria a branch `gh-pages`)
+3. Vá em **Settings → Pages**
+4. Em **Build and deployment**, selecione **Deploy from a branch**
+5. Branch: **gh-pages** | Pasta: **/ (root)**
+6. Salve — em alguns minutos o site ficará em `https://feroddev.github.io/project_rafah_ong/`
 
 ### Deploy manual
 
