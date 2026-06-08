@@ -1,0 +1,679 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Projeto Rafah — ONG que oferece apoio emocional e financeiro a pacientes e famílias em situação de vulnerabilidade."
+    />
+    <title>Início | Projeto Rafah</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo</a>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="header-shell">
+          <div class="header-row">
+            <a class="brand" href="index.html">
+              <img
+                class="brand-img"
+                src="assets/logo_projeto.png"
+                width="220"
+                height="70"
+                decoding="async"
+                alt="Projeto Rafah"
+              />
+            </a>
+            <button
+              type="button"
+              class="nav-toggle"
+              aria-expanded="false"
+              aria-controls="header-nav-slot"
+              id="btn-menu"
+            >
+              <span class="visually-hidden">Abrir menu</span>
+              <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+            <div class="header-nav-slot" id="header-nav-slot">
+              <nav
+                class="nav-pill site-nav"
+                id="menu-principal"
+                aria-label="Principal"
+              >
+                <ul class="nav-pill__links">
+                  <li>
+                    <a href="index.html" aria-current="page">Início</a>
+                  </li>
+                  <li><a href="quem-somos.html">Quem somos</a></li>
+                  <li><a href="acoes.html">Ações</a></li>
+                  <li><a href="depoimentos.html">Depoimentos</a></li>
+                  <li><a href="voluntario.html">Seja voluntário</a></li>
+                </ul>
+                <a class="nav-pill__cta nav-cta" href="doar.html">Doar</a>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="conteudo-principal" class="site-main site-main--home">
+        <section class="hero-landing" aria-labelledby="titulo-hero">
+          <svg
+            width="0"
+            height="0"
+            aria-hidden="true"
+            focusable="false"
+            style="position: absolute; overflow: hidden"
+          >
+            <defs>
+              <clipPath id="hero-blob-clip" clipPathUnits="objectBoundingBox">
+                <path
+                  d="M0.35,0.05 C0.55,0.02 0.88,0.1 0.94,0.28 C0.99,0.45 0.96,0.72 0.82,0.88 C0.66,0.98 0.38,0.98 0.18,0.88 C0.04,0.75 0.02,0.48 0.1,0.28 C0.16,0.12 0.22,0.06 0.35,0.05 Z"
+                />
+              </clipPath>
+            </defs>
+          </svg>
+          <div class="hero-landing__grid">
+            <div class="hero-landing__copy">
+              <p class="hero-landing__kicker">
+                <span class="hero-landing__kicker-text">Acreditamos que</span>
+                <span class="hero-landing__kicker-heart" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill="currentColor"
+                      d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 6 4 4 6.5 4c1.74 0 3.41 1.01 4.5 2.09C12.09 5.01 13.76 4 15.5 4 18 4 20 6 20 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+                    />
+                  </svg>
+                </span>
+              </p>
+              <h1 id="titulo-hero" class="hero-landing__title">
+                <span class="hero-landing__title-serif">o amor</span>
+                <span class="hero-landing__title-cura">
+                  <span class="hero-landing__cura">cura.</span>
+                  <svg
+                    class="hero-landing__cura-line"
+                    viewBox="0 0 200 28"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M4 18c28 10 72 12 118 4 52-9 72-14 74-14"
+                      stroke="#FDE047"
+                      stroke-width="9"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </span>
+              </h1>
+              <p class="hero-landing__lede">
+                Levamos acolhimento, alegria e esperança a hospitais, abrigos e
+                comunidades através de ações voluntárias que transformam vidas.
+              </p>
+              <div class="hero-landing__actions">
+                <a
+                  class="hero-landing__btn hero-landing__btn--primary"
+                  href="voluntario.html"
+                >
+                  Quero ser voluntário
+                </a>
+                <a
+                  class="hero-landing__btn hero-landing__btn--secondary"
+                  href="doar.html"
+                >
+                  <svg
+                    class="hero-landing__btn-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 21s-6-4.35-6-9.5a4 4 0 0 1 6.5-3.1A4 4 0 0 1 18 11.5C18 16.65 12 21 12 21z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                  Fazer doação
+                </a>
+              </div>
+            </div>
+            <div class="hero-landing__visual">
+              <div class="hero-landing__blob">
+                <div class="hero-landing__blob-mask">
+                  <img
+                    class="hero-landing__blob-img"
+                    src="public/fototelainicial.jpeg"
+                    width="900"
+                    height="980"
+                    decoding="async"
+                    alt="Criança em leito hospitalar com voluntários fantasiados que formam corações com as mãos ao redor."
+                  />
+                </div>
+                <svg
+                  class="hero-landing__deco-heart"
+                  viewBox="0 0 64 56"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M32 48S8 32 8 18c0-8 6.5-14 14-14 5 0 9.5 2.5 10 7 .5-4.5 5-7 10-7 7.5 0 14 6 14 14 0 14-24 30-24 30z"
+                    stroke="#FDE047"
+                    stroke-width="2.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div class="hero-landing__deco-dots" aria-hidden="true"></div>
+                <svg
+                  class="hero-landing__deco-sparkle"
+                  viewBox="0 0 40 40"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M8 28l6-14M14 32l10-22M4 18h14"
+                    stroke="#D946EF"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="mission-section" aria-labelledby="sec-missao">
+          <h2 class="visually-hidden" id="sec-missao">Nossa atuação</h2>
+          <div class="mission-section__inner">
+          <div class="mission-grid">
+            <article class="mission-card">
+              <div class="mission-card__top">
+                <div class="mission-card__icon" aria-hidden="true">
+                  <img
+                    class="mission-card__icon-img"
+                    src="public/goal.png"
+                    width="72"
+                    height="72"
+                    alt=""
+                    decoding="async"
+                  />
+                </div>
+                <div class="mission-card__head">
+                  <h3 class="mission-card__title">Nossa missão</h3>
+                  <span class="mission-card__rule" aria-hidden="true"></span>
+                </div>
+              </div>
+              <p>
+                Acolher pacientes e famílias em hospitais e lares com visitas
+                humanizadas, apoio emocional e solidariedade que alivia o peso da
+                doença.
+              </p>
+              <a class="mission-card__link" href="quem-somos.html">
+                Saiba mais <span aria-hidden="true">→</span>
+              </a>
+            </article>
+            <article class="mission-card">
+              <div class="mission-card__top">
+                <div class="mission-card__icon" aria-hidden="true">
+                  <img
+                    class="mission-card__icon-img"
+                    src="public/help.png"
+                    width="72"
+                    height="72"
+                    alt=""
+                    decoding="async"
+                  />
+                </div>
+                <div class="mission-card__head">
+                  <h3 class="mission-card__title">Como ajudar</h3>
+                  <span class="mission-card__rule" aria-hidden="true"></span>
+                </div>
+              </div>
+              <p>
+                Doe via PIX, traga itens para o bazar solidário ou ofereça seu
+                tempo como voluntário nas nossas rotas nos hospitais parceiros.
+              </p>
+              <a class="mission-card__link" href="doar.html">
+                Saiba mais <span aria-hidden="true">→</span>
+              </a>
+            </article>
+            <article class="mission-card">
+              <div class="mission-card__top">
+                <div class="mission-card__icon" aria-hidden="true">
+                  <img
+                    class="mission-card__icon-img"
+                    src="public/volunteers.png"
+                    width="72"
+                    height="72"
+                    alt=""
+                    decoding="async"
+                  />
+                </div>
+                <div class="mission-card__head">
+                  <h3 class="mission-card__title">Seja um Rafah</h3>
+                  <span class="mission-card__rule" aria-hidden="true"></span>
+                </div>
+              </div>
+              <p>
+                Rafah significa “Deus que cura”. Faça parte de quem leva
+                esperança, música e cuidado a quem mais precisa — com treinamento
+                e respeito à biossegurança.
+              </p>
+              <a
+                class="mission-card__link mission-card__link--volunteer"
+                href="voluntario.html"
+              >
+                Quero ser voluntário <span aria-hidden="true">→</span>
+              </a>
+            </article>
+          </div>
+          <article
+            class="mission-card mission-card--full"
+            aria-labelledby="sec-acoes-home"
+          >
+            <div class="mission-card__top">
+              <div class="mission-card__icon" aria-hidden="true">
+                <img
+                  class="mission-card__icon-img"
+                  src="public/handshake.png"
+                  width="72"
+                  height="72"
+                  alt=""
+                  decoding="async"
+                />
+              </div>
+              <div class="mission-card__head">
+                <h2 class="mission-card__title" id="sec-acoes-home">
+                  Nossas ações
+                </h2>
+                <span class="mission-card__rule" aria-hidden="true"></span>
+              </div>
+            </div>
+            <p>
+              Visitas humanizadas nos hospitais Baleia e Vera Cruz, lares e
+              casas de acolhimento, apoio a famílias em vulnerabilidade e o
+              Bazar Solidário na Rua Piauí, 164.
+            </p>
+            <a class="mission-card__link" href="acoes.html">
+              Saiba mais <span aria-hidden="true">→</span>
+            </a>
+          </article>
+          </div>
+        </section>
+
+        <section
+          class="section-actions-transform"
+          aria-labelledby="titulo-acoes-transformam"
+        >
+          <h2 class="actions-transform-title" id="titulo-acoes-transformam">
+            <span
+              class="actions-transform-title__slashes"
+              aria-hidden="true"
+            ></span>
+            <span class="actions-transform-title__label">
+              AÇÕES <span class="actions-transform-title__que">QUE</span>
+              TRANSFORMAM
+            </span>
+            <span
+              class="actions-transform-title__slashes actions-transform-title__slashes--mirror"
+              aria-hidden="true"
+            ></span>
+          </h2>
+          <div
+            class="carousel carousel--transform-actions"
+            id="carousel-home"
+            data-carousel
+            tabindex="0"
+            aria-describedby="carousel-home-status"
+          >
+            <div class="carousel__edge-layout">
+              <button
+                type="button"
+                class="carousel__btn carousel__btn--prev"
+                id="carousel-home-prev"
+                aria-controls="carousel-home-track"
+                aria-label="Página anterior"
+              >
+                <span aria-hidden="true">‹</span>
+              </button>
+              <div class="carousel__viewport carousel__viewport--cards">
+                <ul class="carousel__track" id="carousel-home-track">
+                  <li class="carousel__slide carousel__slide--cards-page" aria-hidden="false">
+                    <div class="transform-cards-grid">
+                      <article class="transform-card transform-card--instagram">
+                        <div class="transform-card__media">
+                          <a
+                            class="transform-card__media-link"
+                            href="https://www.instagram.com/p/DYIno5QDs4r/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Abrir post no Instagram"
+                          >
+                            <img
+                              class="transform-card__img"
+                              src="assets/ig-post-dyino5qds4r.jpg"
+                              width="640"
+                              height="480"
+                              alt="Voluntário fantasiado de super-herói acolhendo recém-nascido em ambiente hospitalar."
+                              decoding="async"
+                            />
+                          </a>
+                        </div>
+                        <div class="transform-card__footer">
+                          <div class="transform-card__footer-text">
+                            <a
+                              class="transform-card__ig-link"
+                              href="https://www.instagram.com/p/DYIno5QDs4r/"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              >Ver no Instagram</a>
+                          </div>
+                          <span
+                            class="transform-card__heart transform-card__heart--pink"
+                            aria-hidden="true"
+                          >
+                            <svg viewBox="0 0 32 28" width="28" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M16 24.5S4.5 16.5 4.5 9.5c0-4 3.2-7 7-7 2.5 0 4.5 1.3 4.5 3.5 0-2.2 2-3.5 4.5-3.5 3.8 0 7 3 7 7 0 7-11.5 15-11.5 15z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                            </svg>
+                          </span>
+                        </div>
+                      </article>
+                      <article class="transform-card transform-card--instagram">
+                        <div class="transform-card__media">
+                          <a
+                            class="transform-card__media-link"
+                            href="https://www.instagram.com/reel/DYFgsxvO8px/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Abrir reel no Instagram"
+                          >
+                            <img
+                              class="transform-card__img"
+                              src="assets/ig-reel-dyfgsxvo8px.jpg"
+                              width="640"
+                              height="480"
+                              alt="Mãos segurando câmera instantânea e foto revelada em preto e branco."
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </a>
+                        </div>
+                        <div class="transform-card__footer">
+                          <div class="transform-card__footer-text">
+                            <a
+                              class="transform-card__ig-link"
+                              href="https://www.instagram.com/reel/DYFgsxvO8px/"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              >Ver no Instagram</a>
+                          </div>
+                          <span
+                            class="transform-card__heart transform-card__heart--yellow"
+                            aria-hidden="true"
+                          >
+                            <svg viewBox="0 0 32 28" width="28" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M16 24.5S4.5 16.5 4.5 9.5c0-4 3.2-7 7-7 2.5 0 4.5 1.3 4.5 3.5 0-2.2 2-3.5 4.5-3.5 3.8 0 7 3 7 7 0 7-11.5 15-11.5 15z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                            </svg>
+                          </span>
+                        </div>
+                      </article>
+                      <article class="transform-card transform-card--instagram">
+                        <div class="transform-card__media">
+                          <a
+                            class="transform-card__media-link"
+                            href="https://www.instagram.com/reel/DX2oMKLOQuO/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Abrir reel no Instagram"
+                          >
+                            <img
+                              class="transform-card__img"
+                              src="assets/ig-reel-dx2omklquo.jpg"
+                              width="640"
+                              height="480"
+                              alt="Voluntários do Projeto Rafah exibindo certificados de capacitação."
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </a>
+                        </div>
+                        <div class="transform-card__footer">
+                          <div class="transform-card__footer-text">
+                            <a
+                              class="transform-card__ig-link"
+                              href="https://www.instagram.com/reel/DX2oMKLOQuO/"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              >Ver no Instagram</a>
+                          </div>
+                          <span
+                            class="transform-card__heart transform-card__heart--blue"
+                            aria-hidden="true"
+                          >
+                            <svg viewBox="0 0 32 28" width="28" height="24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M16 24.5S4.5 16.5 4.5 9.5c0-4 3.2-7 7-7 2.5 0 4.5 1.3 4.5 3.5 0-2.2 2-3.5 4.5-3.5 3.8 0 7 3 7 7 0 7-11.5 15-11.5 15z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                            </svg>
+                          </span>
+                        </div>
+                      </article>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <button
+                type="button"
+                class="carousel__btn carousel__btn--next"
+                id="carousel-home-next"
+                aria-controls="carousel-home-track"
+                aria-label="Próxima página"
+              >
+                <span aria-hidden="true">›</span>
+              </button>
+            </div>
+            <div class="carousel__dots-below">
+              <div
+                class="carousel__dots"
+                id="carousel-home-dots"
+                role="tablist"
+                aria-label="Selecionar página do carrossel"
+              ></div>
+            </div>
+            <p
+              class="visually-hidden"
+              id="carousel-home-status"
+              aria-live="polite"
+              aria-atomic="true"
+            >
+              Página 1 de 1
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-inner footer-grid">
+          <div class="footer-col footer-col--brand">
+            <img
+              class="footer-logo"
+              src="public/logoFooter.png"
+              width="240"
+              height="120"
+              decoding="async"
+              alt="Projeto Rafah"
+            />
+            <div class="footer-social" aria-label="Redes sociais">
+              <a
+                class="footer-social__link"
+                href="https://www.instagram.com/projetorafah/"
+                rel="noopener noreferrer"
+                target="_blank"
+                aria-label="Instagram do Projeto Rafah"
+              >
+                <img
+                  class="footer-social__icon"
+                  src="public/instagram.png"
+                  width="22"
+                  height="22"
+                  alt=""
+                  decoding="async"
+                />
+              </a>
+              <a
+                class="footer-social__link"
+                href="https://www.facebook.com/projetorafah/"
+                rel="noopener noreferrer"
+                target="_blank"
+                aria-label="Facebook do Projeto Rafah"
+              >
+                <img
+                  class="footer-social__icon"
+                  src="public/facebook.png"
+                  width="22"
+                  height="22"
+                  alt=""
+                  decoding="async"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Navegação</h2>
+            <ul class="footer-links">
+              <li><a href="index.html">Início</a></li>
+              <li><a href="quem-somos.html">Quem somos</a></li>
+              <li><a href="acoes.html">Ações</a></li>
+              <li><a href="depoimentos.html">Depoimentos</a></li>
+              <li><a href="voluntario.html">Seja voluntário</a></li>
+              <li><a href="doar.html">Doar</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 class="footer-heading">Contato</h2>
+            <ul class="footer-contact">
+              <li>
+                <span class="footer-icon" aria-hidden="true">📍</span>
+                Bazar solidário: Rua Piauí, 164
+              </li>
+              <li class="footer-contact__item footer-contact__item--whatsapp">
+                <img
+                  class="footer-contact__whatsapp-icon"
+                  src="public/whatsapp.png"
+                  width="20"
+                  height="20"
+                  alt=""
+                  decoding="async"
+                  aria-hidden="true"
+                />
+                <span class="footer-contact__whatsapp-text">
+                  <a href="https://wa.me/5531997510829">31 99751-0829</a>
+                  (WhatsApp)
+                </span>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col footer-col--donate">
+            <p class="footer-pix-label">Apoie — chave PIX (CNPJ)</p>
+            <p class="footer-pix-key">58693669000196</p>
+            <a class="btn-footer-donate" href="doar.html">Doar</a>
+          </div>
+        </div>
+        <p class="footer-bottom">
+          © <span id="ano-atual"></span> Projeto Rafah. Todos os direitos
+          reservados.
+        </p>
+      </footer>
+    </div>
+    <script>
+      document.getElementById("ano-atual").textContent =
+        new Date().getFullYear();
+      (function () {
+        var btn = document.getElementById("btn-menu");
+        var slot = document.getElementById("header-nav-slot");
+        var nav = document.getElementById("menu-principal");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          var open;
+          if (slot) {
+            open = slot.classList.toggle("is-open");
+          } else if (nav) {
+            open = nav.classList.toggle("is-open");
+          } else {
+            return;
+          }
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+      })();
+      (function () {
+        var root = document.getElementById("carousel-home");
+        if (!root) return;
+        var track = document.getElementById("carousel-home-track");
+        var prev = document.getElementById("carousel-home-prev");
+        var next = document.getElementById("carousel-home-next");
+        var dotsHost = document.getElementById("carousel-home-dots");
+        var status = document.getElementById("carousel-home-status");
+        var slides = track ? track.querySelectorAll(".carousel__slide") : [];
+        var n = slides.length;
+        if (!n || !prev || !next || !dotsHost) return;
+        var i = 0;
+        function prefersReducedMotion() {
+          return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        }
+        function setIndex(nextIndex) {
+          i = (nextIndex + n) % n;
+          var pct = -(i * 100) / n;
+          track.style.transform = "translate3d(" + pct + "%, 0, 0)";
+          for (var s = 0; s < n; s++) {
+            slides[s].setAttribute("aria-hidden", s === i ? "false" : "true");
+          }
+          var dotBtns = dotsHost.querySelectorAll("button");
+          for (var d = 0; d < dotBtns.length; d++) {
+            dotBtns[d].setAttribute("aria-selected", d === i ? "true" : "false");
+            dotBtns[d].tabIndex = d === i ? 0 : -1;
+          }
+          if (status) {
+            status.textContent = "Página " + (i + 1) + " de " + n;
+          }
+        }
+        for (var b = 0; b < n; b++) {
+          (function (index) {
+            var dot = document.createElement("button");
+            dot.type = "button";
+            dot.className = "carousel__dot";
+            dot.setAttribute("role", "tab");
+            dot.setAttribute("aria-label", "Ir para página " + (index + 1));
+            dot.addEventListener("click", function () {
+              setIndex(index);
+            });
+            dotsHost.appendChild(dot);
+          })(b);
+        }
+        if (prefersReducedMotion()) {
+          track.style.transition = "none";
+        }
+        prev.addEventListener("click", function () {
+          setIndex(i - 1);
+        });
+        next.addEventListener("click", function () {
+          setIndex(i + 1);
+        });
+        root.addEventListener("keydown", function (e) {
+          if (e.key === "ArrowLeft") {
+            e.preventDefault();
+            setIndex(i - 1);
+          } else if (e.key === "ArrowRight") {
+            e.preventDefault();
+            setIndex(i + 1);
+          }
+        });
+        setIndex(0);
+      })();
+    </script>
+  </body>
+</html>
